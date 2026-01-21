@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raji VN | Software Developer</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    body { font-family: 'Poppins', sans-serif; }
+  </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+  <!-- Navbar -->
+<nav class="fixed w-full z-50 bg-slate-900/90 backdrop-blur shadow-lg">
+  <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+
+    <!-- Logo -->
+    <h1 class="text-xl font-bold text-amber-400 tracking-wide">
+      Raji VN
+    </h1>
+
+    <!-- Desktop Menu -->
+    <ul class="hidden md:flex space-x-8 font-medium text-gray-200">
+      <li><a href="#about" class="hover:text-amber-400 transition">About</a></li>
+      <li><a href="#skills" class="hover:text-amber-400 transition">Skills</a></li>
+      <li><a href="#projects" class="hover:text-amber-400 transition">Projects</a></li>
+      <li><a href="#contact" class="hover:text-amber-400 transition">Contact</a></li>
+    </ul>
+
+    <!-- Hamburger Button -->
+    <button id="menu-btn" class="md:hidden text-gray-200 text-2xl focus:outline-none">
+      ☰
+    </button>
+
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden md:hidden bg-slate-900 text-gray-200 px-6 pb-6">
+    <a href="#about" class="block py-3 border-b border-gray-700 hover:text-amber-400">About</a>
+    <a href="#skills" class="block py-3 border-b border-gray-700 hover:text-amber-400">Skills</a>
+    <a href="#projects" class="block py-3 border-b border-gray-700 hover:text-amber-400">Projects</a>
+    <a href="#contact" class="block py-3 hover:text-amber-400">Contact</a>
+  </div>
+</nav>
+
+<!-- Toggle Script -->
+<script>
+  const btn = document.getElementById("menu-btn");
+  const menu = document.getElementById("mobile-menu");
+
+  btn.addEventListener("click", () => {
+    menu.classList.toggle("hidden");
+  });
+</script>
+
+  <!-- Hero -->
+<section class="pt-32 pb-28 bg-gradient-to-br from-slate-900 via-gray-900 to-slate-800 text-white relative overflow-hidden">
+  
+  <!-- subtle background glow -->
+  <div class="absolute -top-32 -left-32 w-96 h-96 bg-amber-400/10 rounded-full blur-3xl"></div>
+  <div class="absolute top-40 -right-32 w-96 h-96 bg-indigo-500/10 rounded-full blur-3xl"></div>
+
+  <div class="max-w-6xl mx-auto px-6 text-center relative z-10">
+    
+    <h2 class="text-4xl md:text-5xl lg:text-6xl font-bold mb-6 tracking-tight">
+      Hi, I'm <span class="text-amber-400">Raji VN</span> 👋
+    </h2>
+
+    <p class="text-lg md:text-xl text-gray-300 mb-10">
+      Software Developer • Python • Django
+    </p>
+
+    <div class="flex flex-col sm:flex-row justify-center gap-4">
+      <a href="#contact"
+        class="bg-amber-400 text-gray-900 px-8 py-3 rounded-full font-semibold hover:bg-amber-300 transition">
+        Hire Me
+      </a>
+
+      <a href="#projects"
+        class="border border-gray-400 px-8 py-3 rounded-full font-semibold text-gray-200 hover:bg-white hover:text-gray-900 transition">
+        View Projects
+      </a>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- About -->
+  <section id="about" class="py-20">
+    <div class="max-w-5xl mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-6 text-center">About Me</h3>
+      <p class="text-lg text-gray-600 text-center leading-relaxed">
+        I am a passionate software developer with a strong foundation in Computer Science and hands-on
+        experience building web applications using Python, Django, HTML, CSS, and JavaScript.
+        I enjoy solving problems and creating clean, scalable solutions.
+      </p>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-10 text-center">Skills</h3>
+      <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6">
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">Python</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">Django</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">HTML & CSS</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">JavaScript</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">Git & GitHub</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">PostgreSQL</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">Node JS</div>
+        <div class="bg-white p-6 rounded-xl shadow hover:shadow-lg transition">WordPress</div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-20">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-3xl font-bold mb-10 text-center">Projects</h3>
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-xl shadow p-6 hover:shadow-xl transition">
+          <h4 class="text-xl font-semibold mb-3">foodmArt Management System</h4>
+          <p class="text-gray-600 mb-4">FoodMart: A Web-Based Food Ordering and Management System</p>
+          <span class="text-sm text-blue-600 font-medium">Django • HTML • CSS • JS • Python</span>
+        </div>
+        <div class="bg-white rounded-xl shadow p-6 hover:shadow-xl transition">
+          <h4 class="text-xl font-semibold mb-3">e-PDS</h4>
+          <p class="text-gray-600 mb-4">A web-based system designed to manage ration distribution efficiently, enabling digital record keeping, beneficiary management, and transparent allocation of essential commodities.</p>
+          <span class="text-sm text-blue-600 font-medium"> • Bootstrap • HTML • CSS • JS   • React Js  • Node js  • Express</span
+        </div>
+      </div>
+    </div>
+
+
+      <div class="max-w-6xl mx-auto px-6 mt-4">
+      <div class="grid md:grid-cols-2 gap-8">
+        <div class="bg-white rounded-xl shadow p-6 hover:shadow-xl transition">
+          <h4 class="text-xl font-semibold mb-3">LearnFlow</h4>
+          <p class="text-gray-600 mb-4">A web-based system designed to manage tuition classes efficiently, including student enrollment, fee tracking, attendance, and course management.</p>
+          <span class="text-sm text-blue-600 font-medium">Django • HTML • CSS • JS • Python</span>
+        </div>
+       
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 bg-gray-900 text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h3 class="text-3xl font-bold mb-6">Contact Me</h3>
+      <p class="mb-6 text-gray-300">I'm open to job opportunities, freelance projects, and collaborations.</p>
+      <p class="mb-2">📧 vnraji46@gmail.com</p>
+      <div class="space-x-4 mt-4">
+        <a href="https://github.com/raji-vnc" class="underline hover:text-blue-400">GitHub</a>
+        <a href="https://www.linkedin.com/in/raji-vn-4a20a2275/" class="underline hover:text-blue-400">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+  
+
+  <!-- Footer -->
+  <footer class="bg-black text-gray-400 text-center py-4">
+    © 2026 Raji VN. All rights reserved.
+  </footer>
+
+</body>
+</html>
